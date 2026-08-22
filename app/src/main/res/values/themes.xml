@@ -1,0 +1,13 @@
+<resources>
+    <style name="Theme.EbautsTv" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#9C27B0</item>
+        <item name="colorPrimaryDark">#6A0080</item>
+        <item name="colorAccent">#E040FB</item>
+        <item name="android:windowBackground">#121212</item>
+    </style>
+
+    <style name="Theme.EbautsTv.Player" parent="Theme.EbautsTv">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

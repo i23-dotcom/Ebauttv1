@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Currently tuned-in / selected channel: white highlight, like the EPG grid -->
+    <item android:state_selected="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+        </shape>
+    </item>
+    <!-- Pressed feedback -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#4A5568" />
+        </shape>
+    </item>
+    <!-- Default row -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#3A4756" />
+        </shape>
+    </item>
+</selector>
